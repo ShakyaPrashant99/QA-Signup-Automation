@@ -1,0 +1,24 @@
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Private credentials
+.env
+
+# Original recording containing sensitive data
+tests/signup-recorded.spec.js
+
+/backup/
+/documentation/assisted-signup-report/
+
+# Private execution screenshots
+/homepage.png
+/signup-success.png
+
+# Introductory practice tests
+/tests/example.spec.js
+/tests/signup.spec.js
