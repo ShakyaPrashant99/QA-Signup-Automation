@@ -34,7 +34,7 @@ Metric & Result
 i. Live end-to-end tests executed - 1 
 ii. Passed - 1 
 iii. Failed - 0
-iv. Execution duration - 12.6 minutes 
+iv. Execution duration - 1 minutes 
 v. Execution mode - Headed Chromium 
 vi. Manual intervention - Email OTP verification 
 

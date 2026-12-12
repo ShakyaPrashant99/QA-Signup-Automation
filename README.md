@@ -85,3 +85,11 @@ i. Credentials are managed using environment variables.
 ii. Private configuration files are excluded from Git.
 iii. Gmail authentication credentials are not published.
 iv. Raw recordings and potentially sensitive test evidence are excluded from the public repository.
+
+## Demonstration and Test Evidence
+
+- [Demonstration Video](documentation/demo-video.webm)
+- [Test Execution Report](documentation/test-report.md)
+- [Exploratory Bug Report](documentation/bug-report.md)
+
+Latest execution result: 1 passed (1.0 minute).
