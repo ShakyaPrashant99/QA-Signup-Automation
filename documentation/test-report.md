@@ -6,7 +6,7 @@ Attribute & Details
 
 i. Application - The Authorized Partner 
 ii. Module - Signup and Registration 
-iii. Test Date - December 11, 2026 
+iii. Test Date - December 19, 2026 
 iv. Framework - Playwright 
 v. Browser - Chromium 
 vi. Operating System - Windows 
@@ -34,7 +34,7 @@ Metric & Result
 i. Live end-to-end tests executed - 1 
 ii. Passed - 1 
 iii. Failed - 0
-iv. Execution duration - 1 minutes 
+iv. Execution duration - 47.0 seconds 
 v. Execution mode - Headed Chromium 
 vi. Manual intervention - Email OTP verification 
 
